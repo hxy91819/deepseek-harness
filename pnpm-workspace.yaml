@@ -30,8 +30,8 @@ overrides:
   'fflate': '0.8.3'
   # GHSA-8r9p-f939-6h3c, GHSA-q3jh-wrc6-jgq8, GHSA-mrwp-f3q8-3g9p
   'follow-redirects': '1.16.2'
-  # GHSA-3g3m-2fjr-6pw4; only @modelcontextprotocol/server-filesystem resolves glob 13.
-  'glob@^13.0.0': '14.0.2'
+  # GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c; only @modelcontextprotocol/server-filesystem resolves glob 13.
+  'glob@^13.0.0': '14.0.6'
   # GHSA-834v-8h66-3h79; @lexical/headless accepts the v21 Window API.
   'happy-dom@^20.9.0': '21.0.4'
   # GHSA-rmxm-3fg6-px4f, GHSA-jpvv-r467-5p4w, GHSA-qv5m-9pm6-hqp3; @modelcontextprotocol/sdk accepts @hono/node-server 2.x.
