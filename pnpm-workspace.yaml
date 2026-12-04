@@ -22,8 +22,8 @@ overrides:
   # transitive ranges.
   # GHSA-27r3-jxmh-p828
   'body-parser': '2.4.0'
-  # GHSA-c6gr-qvv4-5v3f, GHSA-cg2g-xh64-v4q7, GHSA-mrv2-3pqr-j5jr
-  'dompurify': '3.4.17'
+  # GHSA-c6gr-qvv4-5v3f, GHSA-cg2g-xh64-v4q7, GHSA-mrv2-3pqr-j5jr, GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j
+  'dompurify': '3.5.1'
   # GHSA-333x-w4r6-6crp, GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-5jgf-p345-68v8
   'fast-uri': '3.1.9'
   # GHSA-px8p-9vwx-vf98
