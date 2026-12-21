@@ -1,5 +1,6 @@
 /** Unpack and run a release archive through the actual Loader-mounted SSH consumers. */
 import { spawn } from 'node:child_process'
+import * as fs from 'node:fs/promises'
 import { chmod, mkdir, mkdtemp, readFile, readdir, realpath, rm, writeFile } from 'node:fs/promises'
 import { homedir } from 'node:os'
 import { dirname, join, resolve } from 'node:path'
@@ -33,7 +34,7 @@ async function makeReadonly(directory: string, manifest: ArtifactManifest): Prom
  */
 export async function extractHelper(archive: string, directory: string): Promise<string> {
   const entries: { path: string; type: string }[] = []
-  await list({ file: archive, onReadEntry: (entry) => { entries.push({ path: entry.path, type: entry.type }) } })
+  await list({ file: archive, fs, onEntry: (entry) => { entries.push({ path: entry.path, type: entry.type }) } })
   const seen = new Set<string>()
   for (const entry of entries) {
     const path = entry.path.replace(/\/$/, '')
@@ -44,7 +45,7 @@ export async function extractHelper(archive: string, directory: string): Promise
     seen.add(path)
   }
   if (!seen.has('dsh-ssh-helper/manifest.json')) throw new Error('SSH helper archive has no manifest.json')
-  await extract({ file: archive, cwd: directory, strict: true })
+  await extract({ file: archive, cwd: directory, strict: true, fs })
   return join(directory, 'dsh-ssh-helper')
 }
 
