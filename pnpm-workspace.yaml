@@ -48,8 +48,8 @@ overrides:
   # GHSA-rmxm-3fg6-px4f, GHSA-jpvv-r467-5p4w, GHSA-qv5m-9pm6-hqp3; @modelcontextprotocol/sdk accepts @hono/node-server 2.x.
   '@hono/node-server': '2.1.6'
   # GHSA-5r4p-p66f-jhc7, GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v,
-  # GHSA-4m76-xfj5-7975, GHSA-h7mg-cq63-vhpq
-  'hono': '4.13.16'
+  # GHSA-4m76-xfj5-7975, GHSA-h7mg-cq63-vhpq, GHSA-fchq-xxfc-3c5m
+  'hono': '4.13.26'
   # GHSA-ch52-4w7c-c8xp (last affected 4.2.0)
   'http-cache-semantics': '4.3.0'
   # GHSA-rxp7-6hxx-x8q5
