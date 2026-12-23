@@ -1,5 +1,6 @@
 /** Reject incomplete or modified CUA payloads before any npm publication. */
 import { mkdtempSync, rmSync } from 'node:fs'
+import * as fs from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { extract } from 'tar'
@@ -14,7 +15,7 @@ import { verifyCuaHelperPayload } from './payload.ts'
 export async function verifyCuaHelperTarball(tarball: string, expected: { sourceDigest: string }): Promise<void> {
   const root = mkdtempSync(join(tmpdir(), 'cua-publish-verify-'))
   try {
-    await extract({ file: tarball, cwd: root, strict: true, filter: (path, entry) => {
+    await extract({ file: tarball, cwd: root, strict: true, fs, filter: (path, entry) => {
       if (!path.startsWith('package/') || path.split('/').includes('..')
         || !('type' in entry) || !['File', 'Directory'].includes(entry.type)) throw new Error(`Invalid CUA package entry: ${path}`)
       return true
