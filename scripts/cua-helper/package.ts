@@ -1,6 +1,7 @@
 /** Build company-signed, notarized CUA applications using the existing macOS packaging credentials. */
 import { execFileSync } from 'node:child_process'
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import * as fs from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import { basename, join, resolve } from 'node:path'
 import { isEntry } from '../release/process.ts'
@@ -84,7 +85,7 @@ async function main(): Promise<void> {
     await create({ cwd: payload, file: archive, gzip: true, portable: true }, [CUA_MANIFEST, 'native'])
     const extracted = join(scratch, 'extracted')
     mkdirSync(extracted)
-    await extract({ cwd: extracted, file: archive, strict: true })
+    await extract({ cwd: extracted, file: archive, strict: true, fs })
     verifyCuaHelperPayload(extracted, { sourceDigest, buildKey })
     for (const { architecture, bundle } of applications) {
       const application = join(extracted, 'native/bin', `darwin-${architecture}`, bundle, CUA_APPLICATION)

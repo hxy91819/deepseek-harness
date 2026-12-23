@@ -24,6 +24,70 @@ overrides:
   'undici@^8': '8.12.4'
   '@deepseek-ai/cosmokit': 'link:vendor/cosmokit'
   '@deepseek-ai/schemastery': 'link:vendor/schemastery'
+  # Transitive releases with a patched version. Direct dependencies carry the
+  # fixed version in their own manifests; these overrides cover the remaining
+  # transitive ranges.
+  # GHSA-27r3-jxmh-p828
+  'body-parser': '2.4.0'
+  # GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh, GHSA-w3gc-668g-rf8f
+  'cross-spawn': '7.1.1'
+  # GHSA-c6gr-qvv4-5v3f, GHSA-cg2g-xh64-v4q7, GHSA-mrv2-3pqr-j5jr, GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j
+  'dompurify': '3.5.1'
+  # GHSA-333x-w4r6-6crp, GHSA-w74x-v6f9-j3xg, GHSA-wjr9-j795-jxcr, GHSA-5jgf-p345-68v8
+  'fast-uri': '3.1.9'
+  # GHSA-px8p-9vwx-vf98
+  'fflate': '0.8.3'
+  # GHSA-5v7r-6r5c-r473, GHSA-j47w-4g3g-c36v
+  'file-type': '21.3.2'
+  # GHSA-8r9p-f939-6h3c, GHSA-q3jh-wrc6-jgq8, GHSA-mrwp-f3q8-3g9p
+  'follow-redirects': '1.16.2'
+  # GHSA-3g3m-2fjr-6pw4, GHSA-qxr8-q827-836c; only @modelcontextprotocol/server-filesystem resolves glob 13.
+  'glob@^13.0.0': '14.0.6'
+  # GHSA-834v-8h66-3h79; @lexical/headless accepts the v21 Window API.
+  'happy-dom@^20.9.0': '21.0.4'
+  # GHSA-rmxm-3fg6-px4f, GHSA-jpvv-r467-5p4w, GHSA-qv5m-9pm6-hqp3; @modelcontextprotocol/sdk accepts @hono/node-server 2.x.
+  '@hono/node-server': '2.1.6'
+  # GHSA-5r4p-p66f-jhc7, GHSA-3gg2-335m-rxc6, GHSA-46wx-v44x-9hh2, GHSA-4h7h-rv7c-7m2v,
+  # GHSA-4m76-xfj5-7975, GHSA-h7mg-cq63-vhpq, GHSA-fchq-xxfc-3c5m
+  'hono': '4.13.26'
+  # GHSA-ch52-4w7c-c8xp (last affected 4.2.0)
+  'http-cache-semantics': '4.3.0'
+  # GHSA-rxp7-6hxx-x8q5
+  'ip-address': '10.7.4'
+  # GHSA-238p-pmpm-9mq7; mermaid and micromark-extension-math only call renderToString.
+  'katex@^0.16.0': '0.18.2'
+  # GHSA-g3hv-75wg-m249 affects every release before 11.0.1; 11.0.10 also
+  # enforces glob's ignore-pattern braceExpandMax instead of only capping rows.
+  'minimatch': '11.0.10'
+  # GHSA-22jm-h49p-29qw, GHSA-46jr-4wx8-v453, GHSA-6prh-2h8m-c8cw, GHSA-rvq5-wwqv-78pq
+  '@modelcontextprotocol/sdk': '1.32.2'
+  # GHSA-4487-j8r4-4g2f, GHSA-6889-vf6x-f3g5, GHSA-6cv4-p8m7-4r25,
+  # GHSA-j8rw-jp99-435v, GHSA-w4xr-hqv8-ch44, GHSA-w73w-hhm4-q25p; selfsigned accepts node-forge ^1.
+  'node-forge': '1.4.4'
+  # GHSA-6pq8-jhm2-2vcw
+  'qs': '6.17.1'
+  # GHSA-vr58-973w-rrxh, GHSA-85hq-9rm8-3w8q
+  'protobufjs@^7': '7.6.6'
+  # GHSA-25mm-r35j-6hgm, GHSA-mhqm-9wj8-w7r4, GHSA-jmj2-9c5q-vw73, GHSA-hqgx-p3r3-2cfg,
+  # GHSA-gvrf-jx37-rjv5, GHSA-6wwr-g865-f46r, GHSA-4pf9-5fpx-xmr6, GHSA-3wwj-8j6r-q339,
+  # GHSA-98v3-7xjr-fg83, GHSA-wpwg-r92p-fjjh, GHSA-rgjp-p5j7-w36x, GHSA-qv2w-fc3h-pm27,
+  # GHSA-p96f-8xj2-g85p, GHSA-mpg7-vg3p-wc3m, GHSA-ffhw-4r4q-5cwv, GHSA-7c32-79xj-j3jp,
+  # GHSA-72fp-85cc-g945, GHSA-ph3c-p786-j4rp, GHSA-xm6h-2993-3ch9, GHSA-9hmx-4f52-v64x,
+  # GHSA-9239-v992-p74f, GHSA-5qxq-cgm8-6j7r, GHSA-343g-5v7x-x325
+  'tar': '8.0.2'
+  # @botiverse/oar pins 8.10.2 for the embedded OAR runtime.
+  'undici@8.10.2': '8.12.4'
+  # GHSA-w5hq-g745-h8pq; uuid 11.1.1 keeps the CommonJS entry exceljs and
+  # tencentcloud-sdk-nodejs-common require.
+  'uuid@^8.3.0': '11.1.1'
+  'uuid@^9.0.0': '11.1.1'
+  # GHSA-4w7w-66w2-5vf9 and related Vite advisories have no 5.x patch; VitePress 1.6.4 runs on Vite 6.4.5.
+  # VitePress accepts Vite 6; keep its copy on the same patched patch release as the website.
+  'vitepress>vite': '6.4.6'
+  # GHSA-37g9-w4hg-h9qr
+  'ws': '8.23.0'
+  # GHSA-mrhx-c7xc-m3w5
+  'zod': '4.6.6'
 
 peerDependencyRules:
   allowedVersions:
@@ -130,6 +194,7 @@ minimumReleaseAgeExclude:
   - electron@44.11.5
   # Stagehand 4.4.0 carries the reviewed zod 4.6.6 pin; install it without the release-age wait.
   - '@browserbasehq/stagehand@4.4.0'
+  - minimatch@11.0.10
 patchedDependencies:
   '@botiverse/oar@0.67.0': patches/@botiverse__oar@0.67.0.patch
   '@earendil-works/pi-ai@1.9.0': patches/@earendil-works__pi-ai@1.9.0.patch
@@ -139,7 +204,11 @@ patchedDependencies:
   '@yao-pkg/pkg@6.21.0': patches/@yao-pkg__pkg@6.21.0.patch
   app-builder-lib@26.17.0: patches/app-builder-lib@26.17.0.patch
   exceljs@4.4.0: patches/exceljs@4.4.0.patch
+  # minimatch 11 dropped the CommonJS default export and replaced pattern-set
+  # objects; keep legacy glob 7 and esModuleInterop consumers working.
+  glob@7.2.3: patches/glob@7.2.3.patch
   lexical@0.49.0: patches/lexical@0.49.0.patch
   mdast-util-gfm-autolink-literal@2.0.1: patches/mdast-util-gfm-autolink-literal@2.0.1.patch
   micromark-extension-gfm-autolink-literal@2.1.0: patches/micromark-extension-gfm-autolink-literal@2.1.0.patch
+  minimatch@11.0.10: patches/minimatch@11.0.10.patch
   node-pty@1.2.0-beta.15: patches/node-pty@1.2.0-beta.15.patch
