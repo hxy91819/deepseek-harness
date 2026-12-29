@@ -1,0 +1,9 @@
+diff --git a/dist/commonjs/index.js b/dist/commonjs/index.js
+index 8e1a2b994958305e1a04d9809496e5fabc178507..427cf6f35e4d139b1f6543ed5574d52cfdfa038c 100644
+--- a/dist/commonjs/index.js
++++ b/dist/commonjs/index.js
+@@ -1880,3 +1880,4 @@ exports.minimatch.Minimatch = Minimatch;
+ exports.minimatch.escape = escape_js_1.escape;
+ exports.minimatch.unescape = unescape_js_1.unescape;
+ //# sourceMappingURL=index.js.map
++exports.default = exports.minimatch;
