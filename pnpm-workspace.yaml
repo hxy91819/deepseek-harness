@@ -62,8 +62,11 @@ overrides:
   # GHSA-22jm-h49p-29qw, GHSA-46jr-4wx8-v453, GHSA-6prh-2h8m-c8cw, GHSA-rvq5-wwqv-78pq
   '@modelcontextprotocol/sdk': '1.32.2'
   # GHSA-4487-j8r4-4g2f, GHSA-6889-vf6x-f3g5, GHSA-6cv4-p8m7-4r25,
-  # GHSA-j8rw-jp99-435v, GHSA-w4xr-hqv8-ch44, GHSA-w73w-hhm4-q25p; selfsigned accepts node-forge ^1.
-  'node-forge': '1.4.4'
+  # GHSA-j8rw-jp99-435v, GHSA-w4xr-hqv8-ch44, GHSA-w73w-hhm4-q25p,
+  # GHSA-4f24-j528-49r3, GHSA-8vcw-c7rf-mfwq, GHSA-9qhm-wq3j-j774,
+  # GHSA-cr65-7wx4-q5vw, GHSA-j9p8-jr9h-jf4f, GHSA-q5xr-2c22-5qfr,
+  # GHSA-v27q-xm59-5w47; selfsigned accepts node-forge ^1.
+  'node-forge': '1.5.0'
   # GHSA-6pq8-jhm2-2vcw
   'qs': '6.17.1'
   # GHSA-vr58-973w-rrxh, GHSA-85hq-9rm8-3w8q
