@@ -5,6 +5,7 @@
 
 import { createHash, randomUUID } from 'node:crypto'
 import { accessSync, constants, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, symlinkSync, writeFileSync } from 'node:fs'
+import * as fs from 'node:fs/promises'
 import { mkdir, readdir, rename, rm, writeFile } from 'node:fs/promises'
 import { basename, dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -211,7 +212,7 @@ export class DwsRelease {
         if (archive.name.endsWith('.zip')) return unpackExecutable(data, into)
         const file = join(staging, archive.name)
         await writeFile(file, data, { mode: 0o600 })
-        await extract({ file, cwd: into })
+        await extract({ file, cwd: into, fs })
       })
       if (!this.executable()) throw new Error(`dingtalk: ${archive.name} holds no executable ${FILE}`)
     }

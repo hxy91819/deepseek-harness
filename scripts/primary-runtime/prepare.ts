@@ -3,13 +3,14 @@
 import { execFileSync } from 'node:child_process'
 import { createHash, randomUUID } from 'node:crypto'
 import { cpSync, lstatSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, readlinkSync, renameSync, rmSync, writeFileSync } from 'node:fs'
+import * as fs from 'node:fs/promises'
 import { cp } from 'node:fs/promises'
 import { createRequire } from 'node:module'
 import { tmpdir } from 'node:os'
 import { basename, dirname, join, resolve } from 'node:path'
 import { parseArgs } from 'node:util'
-import extractZip from 'extract-zip'
 import { x as extractTar } from 'tar'
+import { extractZip } from '../zip-extract.ts'
 import { copyPrimaryRuntime, parsePrimaryRuntime, workspaceDependencyPaths, type PrimaryRuntimeManifest } from '@deepseek-ai/dsh-tool-workspace-dependencies'
 import { acceptsNpmPlatform } from '../npm-platform.ts'
 import lock from './lock.json' with { type: 'json' }
@@ -76,7 +77,7 @@ export async function downloadRuntimeNpmPackage(artifact: RuntimeNpmArchive, des
   const checksum = Buffer.from(artifact.integrity.slice(7), 'base64').toString('hex')
   const archive = await downloadPrimaryRuntimeAsset(artifact.url, checksum, cache, 'sha512')
   mkdirSync(destination, { recursive: true })
-  await extractTar({ file: archive, cwd: destination, strip: 1 })
+  await extractTar({ file: archive, cwd: destination, strip: 1, fs })
   const installed = JSON.parse(readFileSync(join(destination, 'package.json'), 'utf8')) as { name?: string; version?: string }
   if (installed.name !== artifact.name || installed.version !== artifact.version) throw new Error(`runtime download: package identity mismatch for ${artifact.name}`)
 }
@@ -95,7 +96,7 @@ export async function downloadNodeRuntime(target: PrimaryRuntimeTarget, destinat
   const staging = mkdtempSync(join(tmpdir(), 'dsh-node-'))
   try {
     if (target === 'win-x64') await extractZip(archive, { dir: staging })
-    else await extractTar({ file: archive, cwd: staging })
+    else await extractTar({ file: archive, cwd: staging, fs })
     const source = join(staging, filename.replace(/\.(?:zip|tar\.gz)$/u, ''))
     mkdirSync(join(destination, 'bin'), { recursive: true })
     cpSync(join(source, ...(target === 'win-x64' ? ['node.exe'] : ['bin', 'node'])),
@@ -224,7 +225,7 @@ export async function preparePrimaryRuntime(options: PreparePrimaryRuntimeOption
       }
       prunePnpmForeignNativePackages(join(dependencies, 'pnpm'), platform, arch)
     }
-    await extractTar({ file: await pythonArchive(target, paths.downloads), cwd: dependencies })
+    await extractTar({ file: await pythonArchive(target, paths.downloads), cwd: dependencies, fs })
     const manifest: PrimaryRuntimeManifest = {
       desktopVersion: options.version,
       platform,
