@@ -25,12 +25,12 @@ overrides:
   http-cache-semantics: 4.3.0
   ip-address: 10.7.4
   katex@^0.16.0: 0.18.2
-  minimatch: 11.0.10
+  minimatch: 11.0.25
   '@modelcontextprotocol/sdk': 1.32.2
   node-forge: 1.5.0
   qs: 6.17.1
   protobufjs@^7: 7.6.6
-  tar: 8.0.2
+  tar: 8.2.2
   undici@8.10.2: 8.12.4
   uuid@^8.3.0: 11.1.1
   uuid@^9.0.0: 11.1.1
@@ -51,7 +51,7 @@ patchedDependencies:
   lexical@0.49.0: 54c4413db208cf234cb68c6a837f2523d3b319aa17911f1da385af08362e1356
   mdast-util-gfm-autolink-literal@2.0.1: 7fa6fc7927128a45c3f148d31faf388806895e2de39c14a144200edbc1e7aaa0
   micromark-extension-gfm-autolink-literal@2.1.0: 906ae7c0cd1f69e7ee308a41bc0542e0085276ac7517e56e96f0ccaf5a89327d
-  minimatch@11.0.10: 81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76
+  minimatch@11.0.25: 2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5
   node-pty@1.2.0-beta.15: 9d30053266d0f39d3debe894c675867f6782da6bcadbc94a693b3cfb9eff8ed0
 
 importers:
@@ -353,8 +353,8 @@ importers:
         specifier: ^5.0.0
         version: 5.0.0
       tar:
-        specifier: 8.0.2
-        version: 8.0.2
+        specifier: 8.2.2
+        version: 8.2.2
       tsc-compat:
         specifier: link:./scripts/tsc-compat
         version: link:scripts/tsc-compat
@@ -1151,8 +1151,8 @@ importers:
         specifier: ^7.8.5
         version: 7.8.5
       tar:
-        specifier: 8.0.2
-        version: 8.0.2
+        specifier: 8.2.2
+        version: 8.2.2
       yaml:
         specifier: ^2.9.0
         version: 2.9.0
@@ -9935,8 +9935,8 @@ importers:
         specifier: 0.8.3
         version: 0.8.3
       tar:
-        specifier: 8.0.2
-        version: 8.0.2
+        specifier: 8.2.2
+        version: 8.2.2
       zod:
         specifier: 4.6.6
         version: 4.6.6
@@ -10187,8 +10187,8 @@ importers:
         specifier: link:../../../vendor/schemastery
         version: link:../../../vendor/schemastery
       tar:
-        specifier: 8.0.2
-        version: 8.0.2
+        specifier: 8.2.2
+        version: 8.2.2
       yaml:
         specifier: ^2.4.2
         version: 2.9.0
@@ -26915,8 +26915,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@isaacs/nonrecursive-glob-match@1.1.0':
-    resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@joplin/turndown-plugin-gfm@1.0.67':
     resolution: {integrity: sha512-FZfW5EZfidhzd1IaY1uxHnIZPTVOxAdleMZ4/1U6Nt5b7+Qj5JThDnaIomuJtetnUBzuRNbe9FWMuqD4B3dlWA==}
@@ -29411,6 +29411,10 @@ packages:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
     engines: {node: 20 || >=22}
 
+  brace-expansion@5.1.6:
+    resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
+    engines: {node: 20 || >=22}
+
   brotli@1.3.3:
     resolution: {integrity: sha512-oTKjJdShmDuGW94SyyaoQvAjf30dZaHnjJ8uAF+u2/vGJkJbJPJAT1gDiOJP5v1Zb6f9KEyW/1HpuaWIXtGHPg==}
 
@@ -31553,8 +31557,8 @@ packages:
     resolution: {integrity: sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  minimatch@11.0.10:
-    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+  minimatch@11.0.25:
+    resolution: {integrity: sha512-Oru0C4Ixg+f5WOkcNlaA3a3ZSsLFuCcAlQ0WLA38XtPK55REJF5HwH2nU/c2uCwdDf4vpzrXsYQ/Bx4oigVlVA==}
     engines: {node: 20 || >=22}
 
   minimist@1.2.8:
@@ -32716,8 +32720,8 @@ packages:
   tar-stream@3.2.1:
     resolution: {integrity: sha512-nqsEO8zLZJvrOMdEwkA0QdCLFbetHMn95Zqu4fKwX+hkaTWJPZZOrxx/PwtxoK0MMGQmBQNRW3CPs8IFYQz4cQ==}
 
-  tar@8.0.2:
-    resolution: {integrity: sha512-1keL/dBVXwzliTinVjILeV/qZ2K3NNVFpg4JM1h3REOUJFamSLZmzVbCJXS6mF91//NwSaCbQ0gqmNwzE+ExCA==}
+  tar@8.2.2:
+    resolution: {integrity: sha512-SD0n5qq4mQyn/g6I2TpxzUPzMiCquZOH2E6dRmJ/E9PfV6XFz9Al2lKnGjFIBEVG69k8xnkBCmw+RmD1y7M90w==}
     engines: {node: '>=22'}
 
   teex@1.0.1:
@@ -34421,7 +34425,7 @@ snapshots:
       ignore: 7.0.8
       jiti: 2.7.0
       lovely-mermaid: 0.3.3
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       proper-lockfile: 4.1.2
       quickjs-wasi: 3.6.2
       semver: 7.8.5
@@ -34461,7 +34465,7 @@ snapshots:
     dependencies:
       commander: 5.1.0
       glob: 7.2.3(patch_hash=d9456551173c32e298b71babfd7ea6e3b301b427e2042e1e72226fabac98c510)
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
 
   '@electron/fuses@1.8.0':
     dependencies:
@@ -34533,7 +34537,7 @@ snapshots:
       debug: 4.4.3(supports-color@9.4.0)
       dir-compare: 4.2.0
       fs-extra: 11.4.0
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       plist: 3.1.0
     transitivePeerDependencies:
       - supports-color
@@ -34847,7 +34851,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3(supports-color@9.4.0)
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
     transitivePeerDependencies:
       - supports-color
 
@@ -35088,7 +35092,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.0': {}
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
 
   '@joplin/turndown-plugin-gfm@1.0.67': {}
 
@@ -35450,7 +35454,7 @@ snapshots:
       '@modelcontextprotocol/sdk': 1.32.2(supports-color@9.4.0)(zod@4.6.6)
       diff: 8.0.4
       glob: 14.0.6
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
     transitivePeerDependencies:
       - '@cfworker/json-schema'
       - supports-color
@@ -37030,7 +37034,7 @@ snapshots:
       resolve: 1.22.12
       resolve.exports: 2.0.3
       stream-meter: 1.0.4
-      tar: 8.0.2
+      tar: 8.2.2
       tinyglobby: 0.2.17
       unzipper: 0.12.5
     transitivePeerDependencies:
@@ -37170,13 +37174,13 @@ snapshots:
       js-yaml: 4.3.2
       json5: 2.2.3
       lazy-val: 1.0.5
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       pkijs: 3.4.0
       plist: 3.1.0
       proper-lockfile: 4.1.2
       resedit: 1.7.2
       semver: 7.7.4
-      tar: 8.0.2
+      tar: 8.2.2
       temp-file: 3.4.0
       tiny-async-pool: 1.3.0
       unzipper: 0.12.5
@@ -37360,6 +37364,10 @@ snapshots:
   bowser@2.14.1: {}
 
   brace-expansion@5.0.12:
+    dependencies:
+      balanced-match: 4.0.4
+
+  brace-expansion@5.1.6:
     dependencies:
       balanced-match: 4.0.4
 
@@ -37973,7 +37981,7 @@ snapshots:
 
   dir-compare@4.2.0:
     dependencies:
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       p-limit: 3.1.0
 
   dmg-builder@26.17.0(electron-builder-squirrel-windows@26.17.0)(supports-color@9.4.0):
@@ -38252,7 +38260,7 @@ snapshots:
       globals: 17.7.0
       jsx-ast-utils-x: 0.1.0
       lodash.merge: 4.6.2
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       scslre: 0.3.0
       semver: 7.8.5
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -38301,7 +38309,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -38513,7 +38521,7 @@ snapshots:
 
   filelist@1.0.6:
     dependencies:
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
 
   finalhandler@2.1.1(supports-color@9.4.0):
     dependencies:
@@ -38727,7 +38735,7 @@ snapshots:
 
   glob@14.0.6:
     dependencies:
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       minipass: 7.1.3
       path-scurry: 3.0.3
 
@@ -38736,7 +38744,7 @@ snapshots:
       fs.realpath: 1.0.0
       inflight: 1.0.6
       inherits: 2.0.4
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
       once: 1.4.0
       path-is-absolute: 1.0.1
 
@@ -39931,10 +39939,10 @@ snapshots:
 
   mimic-response@4.0.0: {}
 
-  minimatch@11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76):
+  minimatch@11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5):
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.0
-      brace-expansion: 5.0.12
+      '@isaacs/nonrecursive-glob-match': 1.1.14
+      brace-expansion: 5.1.6
 
   minimist@1.2.8: {}
 
@@ -40076,7 +40084,7 @@ snapshots:
       nopt: 9.0.0
       proc-log: 6.1.0
       semver: 7.8.5
-      tar: 8.0.2
+      tar: 8.2.2
       tinyglobby: 0.2.17
       undici: 6.29.1
       which: 6.0.1
@@ -40574,7 +40582,7 @@ snapshots:
 
   readdir-glob@1.1.3:
     dependencies:
-      minimatch: 11.0.10(patch_hash=81dc4bcfe883271991368eae4dbe9bcb547e8d00d7f2d1ac12a0b0d8b1606d76)
+      minimatch: 11.0.25(patch_hash=2f76372b20639f62e1ca3433e0ad40b29aa1a069cba1f812f88b662a542b1bc5)
 
   readdirp@4.1.2: {}
 
@@ -41183,7 +41191,7 @@ snapshots:
       - bare-buffer
       - react-native-b4a
 
-  tar@8.0.2: {}
+  tar@8.2.2: {}
 
   teex@1.0.1:
     dependencies:
